@@ -14,7 +14,7 @@ Plain HTML and one stylesheet: no build step, scripts, cookies, trackers or outs
 ## Rules
 
 - The privacy policy must match what the game really does. Change it, and its date, together with the game.
-- `app-ads.txt` must stay at the root. Its line is the one AdMob shows under Apps, app-ads.txt.
+- `app-ads.txt` must stay at the root. Its line is the one AdMob shows under Apps, app-ads.txt. AdMob can verify it only after a store listing with this website is live.
 - Links between pages are relative, so the pages also open from a folder.
 - No comments in code.
 
@@ -27,3 +27,4 @@ Plain HTML and one stylesheet: no build step, scripts, cookies, trackers or outs
 | A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
 | AAAA | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 | CNAME | `www` | `bessco-games.github.io` |
+| TXT | `_github-pages-challenge-Bessco-Games` | GitHub's code from the organization's Settings, Pages (proves the domain is ours; keep it) |
