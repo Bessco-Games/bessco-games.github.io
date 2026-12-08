@@ -1,0 +1,152 @@
+:root {
+  --bg: #29252b;
+  --surface: #413a43;
+  --raised: #514a52;
+  --text: #f7eee5;
+  --muted: #c8bfbb;
+  --link: #a8c7dc;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+
+header,
+main,
+footer {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1.25rem;
+}
+
+header .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+header .brand img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.45rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+main {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+footer {
+  border-top: 1px solid var(--raised);
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2.25rem 0 0.5rem;
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.0625rem;
+}
+
+p,
+ul {
+  margin: 0 0 0.9rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+address {
+  font-style: normal;
+  margin: 0 0 0.9rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--raised);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.card > :last-child,
+.card ul > :last-child {
+  margin-bottom: 0;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero img {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 2.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.45);
+}
